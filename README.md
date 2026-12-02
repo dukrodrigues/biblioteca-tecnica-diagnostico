@@ -5,6 +5,7 @@ Acervo público de guias rápidos de diagnóstico, códigos de falha (DTC) e esq
 ## Índice de Guias Disponíveis
 
 https://www.4shared.com/folder/Bbn3jmdm/Manuais_Tecnicos_Diagnostico_D.html
+- **Perfil oficial no Scribd (leitura online):** [Eduardo Rodrigues – Guias Técnicos no Scribd](https://pt.scribd.com/user/165702065/Eduardo-Rodrigues)
 - [Códigos de Falha (DTC) e Esquema Elétrico - Yamaha – TDM 850 – 1996](./tabela-diagnostico-esquemas-manual-oficina-yamaha-tdm-850-1996.pdf)
 - [Códigos de Falha (DTC) e Esquema Elétrico - Honda – CRF 450 X – 2019 – 2020](./tabela-diagnostico-esquemas-manual-oficina-honda-crf-450-x-2019-2020.pdf)
 - [Códigos de Falha (DTC) e Esquema Elétrico - Aprilia – Area 51 – 1999](./tabela-diagnostico-esquemas-manual-oficina-aprilia-area-51-1999.pdf)
